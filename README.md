@@ -17,5 +17,5 @@ The script is as easy to use as possible. Simply download the latest version fro
 2. Move everything!
 * The RemoteFunction (pink icon) goes to ReplicatedStorage.
 * The Server Script (white icon) goes to ServerScriptService.
-* The LocalScript (blue incon) goes to **ReplicatedFirst**.
+* The LocalScript (blue icon) goes to **ReplicatedFirst**.
 * Delete the readme script and the folder containing it.
