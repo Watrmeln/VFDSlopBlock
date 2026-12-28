@@ -10,5 +10,12 @@ As of now, the script is quite limited in scope, but will be updated as we find 
 Submit an issue under this repo to flag a potentially AI-generated game or a group making them, and I will review it and if it seems to be AI, it will be added to the list.
 
 ### HOW TO USE IT
-The script is as easy to use as possible. Simply download the latest version from the releases tab (it doesn't auto-update sadly) and place it in the ReplicatedFirst folder in Explorer. The script does the rest!
-Under the script, there is a boolvalue called KickPlayer. When set to true, it will kick the player and display the name of the first hit in the blacklist. When set to false, it will display a popup containing an explanation of the script, and a scrolling list of all the blocked groups the user is in.
+The script is as easy to use as possible. Simply download the latest version from the releases tab (it doesn't auto-update sadly) and follow these simple steps. The script does the rest!
+
+1. Set the Mode
+* Under the script, there is a boolvalue called KickPlayer. When set to true, it will kick the player and display the name of the first hit in the blacklist. When set to false, it will display a popup containing an explanation of the script, and a scrolling list of all the blocked groups the user is in and a one-time (if the player doesnt buy any new ones) popup if there are any gamepass hits.
+2. Move everything!
+* The RemoteFunction (pink icon) goes to ReplicatedStorage.
+* The Server Script (white icon) goes to ServerScriptService.
+* The LocalScript (blue incon) goes to **ReplicatedFirst**.
+* Delete the readme script and the folder containing it.
