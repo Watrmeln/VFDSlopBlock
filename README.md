@@ -19,3 +19,5 @@ The script is as easy to use as possible. Simply download the latest version fro
 * The Server Script (white icon) goes to ServerScriptService.
 * The LocalScript (blue icon) goes to **ReplicatedFirst**.
 * Delete the readme script and the folder containing it.
+
+Check back here every so often, watch the repository, or join [our discord](https://discord.gg/qmzdqEsW85) for updates to the code and filter lists.
