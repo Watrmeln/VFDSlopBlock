@@ -17,7 +17,7 @@ The script is as easy to use as possible. Simply download the latest version fro
 2. Move everything!
 * The RemoteFunction (pink icon) goes to ReplicatedStorage.
 * The Server Script (white icon) goes to ServerScriptService.
-* The LocalScript (blue icon) goes to **ReplicatedFirst**.
+* The LocalScript (blue icon) goes to **ReplicatedFirst** (immediate trigger) or **StarterPlayerScripts** (if you want to manually trigger it).
 * Delete the readme script and the folder containing it.
 
 Check back here every so often, watch the repository, or join [our discord](https://discord.gg/qmzdqEsW85) for updates to the code and filter lists.
