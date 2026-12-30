@@ -7,7 +7,7 @@ We have compiled a list of groups known to have been making games generated almo
 As of now, the script is quite limited in scope, but will be updated as we find more groups that hold entirely agent-generated games, and there are provisions for blocking based off of user gamepasses.
 
 **YOU CAN HELP!**
-Submit an issue under this repo to flag a potentially AI-generated game or a group making them, and I will review it and if it seems to be AI, it will be added to the list.
+Submit an issue under this repo to flag a potentially AI-generated game or a group making them, and I will review it and if it seems to be AI, it will be added to the list. It doesn't have to be transit-specific.
 
 ### HOW TO USE IT
 The script is as easy to use as possible. Simply download the latest version from the releases tab (it doesn't auto-update sadly) and follow these simple steps. The script does the rest!
